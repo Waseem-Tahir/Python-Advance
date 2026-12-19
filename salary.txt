@@ -1,0 +1,4 @@
+Muhammad Hussain,20000
+Muhammad Maisum,17000
+Waseem Tahir,51000
+Hasnain Ali,10000

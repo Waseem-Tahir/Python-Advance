@@ -1,0 +1,4 @@
+Muhammad Hussain salary is 20000
+Muhammad Maisum salary is 17000
+Waseem Tahir salary is 51000
+Hasnain Ali salary is 10000
